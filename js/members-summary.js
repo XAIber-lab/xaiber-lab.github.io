@@ -14,12 +14,13 @@
     director: { singular: "director", plural: "directors" },
     professor: { singular: "professor", plural: "professors" },
     phd: { singular: "PhD candidate", plural: "PhD candidates" },
+    visiting: { singular: "visiting PhD student", plural: "visiting PhD students" },
     collaborator: { singular: "collaborator", plural: "collaborators" }
   };
 
   // Order the summary sentence lists ranks in, regardless of the
   // order cards happen to appear in the DOM.
-  var RANK_ORDER = ["director", "professor", "phd", "collaborator"];
+  var RANK_ORDER = ["director", "professor", "phd", "visiting", "collaborator"];
 
   document.addEventListener("DOMContentLoaded", function () {
     var target = document.getElementById("member-summary");

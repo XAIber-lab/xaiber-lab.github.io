@@ -465,6 +465,7 @@ img.logo-mark {
 .member-card .avatar-placeholder { width: 96px; height: 96px; font-size: 1.6rem; margin: 0 auto 16px; }
 .member-card h3 { margin-bottom: 2px; }
 .member-card .role { margin-bottom: 14px; }
+.member-card .visit-meta { font-family: var(--font-mono); font-size: 0.8rem; color: var(--teal); margin: -8px 0 14px; }
 .member-card .bio-snippet { color: var(--slate); font-size: 0.92rem; margin-bottom: 16px; }
 .member-card .card-link { font-family: var(--font-mono); font-size: 0.85rem; }
 
@@ -489,6 +490,9 @@ img.logo-mark {
 .profile-position { font-family: var(--font-mono); font-size: 0.85rem; color: var(--teal); margin-bottom: 8px; }
 .profile-title { font-family: var(--font-mono); font-size: 0.95rem; font-weight: 600; color: var(--teal); margin-bottom: 4px; }
 .profile-institution { font-family: var(--font-body); font-size: 0.92rem; color: var(--slate); margin-bottom: 16px; }
+/* Visiting PhD students: dates of the stay, directly under the institution */
+.profile-visit { font-family: var(--font-mono); font-size: 0.85rem; color: var(--teal); margin-bottom: 16px; }
+.profile-institution + .profile-visit { margin-top: -8px; }
 .profile-theme { font-family: var(--font-display); font-style: italic; font-size: 1.15rem; color: var(--slate); margin-bottom: 16px; }
 
 .identity-badge {

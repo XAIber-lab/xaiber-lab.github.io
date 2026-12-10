@@ -14,6 +14,7 @@ function onEdit(e) {
     "director": "Director",
     "professor": "Professor",
     "phd": "PhD Candidate",
+    "visiting": "Visiting PhD Student",
     "collaborator": "Collaborator"
   };
 

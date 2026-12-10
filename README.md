@@ -102,7 +102,8 @@ first few real entries:
 
 - **Projects**: first 3, in the order they appear in the Projects sheet.
 - **Members**: first 4, in rank order (Director → Professors → PhD
-  Candidates → Collaborators), matching the grouping on `members.html`.
+  Candidates → Visiting PhD Students → Collaborators), matching the
+  grouping on `members.html`.
 - **Publications**: the 3 most recent by date, same sort as the full
   Publications page.
 
@@ -230,23 +231,37 @@ any change in the sheets instead.
 **Members sheet columns:** `Name, Slug, Rank, Role, Institution, Bio,
 Bio Snippet, Avatar Initials, Photo URL, Badge Word, Email, LinkedIn,
 Google Scholar, ResearchGate, Personal Site, Keywords, Research Summary,
-PhD Date, PhD Topic Title, PhD Topic Description`.
+PhD Date, PhD Topic Title, PhD Topic Description, Visit Start, Visit
+End`.
 
 - **Slug** becomes the filename (`members/<slug>.html`) and is what
   Publications' "Member Slugs" column matches against, and what Member
   Activities' "Member Slug" column links back to — keep all three
   consistent.
-- **Rank** must be exactly `director`, `professor`, `phd`, or
-  `collaborator` (lowercase) — controls grouping on `members.html`.
+- **Rank** must be exactly `director`, `professor`, `phd`, `visiting`,
+  or `collaborator` (lowercase) — controls grouping on `members.html`.
+  `visiting` is the *Visiting PhD Students* section, shown between PhD
+  Candidates and Collaborators.
 - **Bio** is the long version on the personal page; **Bio Snippet** is
   the short version on the members-list card.
 - **Keywords** is comma-separated; the card shows only the first three.
 - **PhD Date** is free text shown as a small line above the PhD Topic
   title (e.g. `Since November 2023`, or a range like `Nov 2023 – 2026`)
   — write it however you'd like it displayed. Leave blank to omit it.
-- **PhD Topic Title/Description/Date** only render when Rank is `phd`,
-  and the PhD Topic section is the first thing shown on the page after
-  the profile header, above Research Interests.
+- **PhD Topic Title/Description/Date** only render when Rank is `phd`
+  or `visiting`, and the PhD Topic section is the first thing shown on
+  the page after the profile header, above Research Interests.
+- **Visiting PhD students** (Rank `visiting`) use the normal
+  **Institution** column for their *home* university, plus two extra
+  columns, **Visit Start** and **Visit End**. Both are free text, shown
+  exactly as written (e.g. `September 2026`). The profile page shows
+  "Visiting period: September 2026 – February 2027" under the
+  institution, and the card on `members.html` shows the institution and
+  the dates under the role. If only one of the two is filled in, it
+  reads "From …" or "Until …"; if both are blank, the line is omitted.
+  These two columns are ignored for every other rank. A visiting
+  student stays listed until their row is removed or its Rank changed:
+  nothing hides them automatically when the visit ends.
 - Any blank field (Photo URL, Badge Word, social links, PhD Topic) is
   simply omitted rather than shown broken.
 - **Email** also drives the plain-text "Contact:" line shown near the
@@ -414,7 +429,8 @@ trigger (Extensions → Apps Script, inside that spreadsheet) that:
   explaining that anything already linking to the old slug will break.
 - (Members only) also watches Rank: the moment Rank is chosen, if
   Role is still empty, it fills Role with a sensible default for that
-  rank (e.g. "PhD Candidate") — editable afterwards, and once Role has
+  rank (e.g. "PhD Candidate", or "Visiting PhD Student" for `visiting`) —
+  editable afterwards, and once Role has
   any value it's never auto-overwritten again.
 
 **These scripts live only inside each spreadsheet's own Apps Script

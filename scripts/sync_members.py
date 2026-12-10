@@ -36,13 +36,19 @@ MEMBERS_DIR = os.path.join(ROOT, "members")
 MEMBERS_HTML_PATH = os.path.join(ROOT, "members.html")
 MEMBERS_JSON_PATH = os.path.join(ROOT, "data", "members.json")
 
-RANK_ORDER = ["director", "professor", "phd", "collaborator"]
+RANK_ORDER = ["director", "professor", "phd", "visiting", "collaborator"]
 RANK_SECTION_TITLES = {
     "director": "Director",
     "professor": "Professors",
     "phd": "PhD Candidates",
+    "visiting": "Visiting PhD Students",
     "collaborator": "Collaborators",
 }
+
+# Ranks whose pages show the "PhD Topic" section (PhD Topic Title /
+# Description / Date columns). Visiting PhD students have a PhD of
+# their own, so they can fill the same columns.
+PHD_TOPIC_RANKS = ("phd", "visiting")
 
 ACTIVITY_SECTIONS = ["projects", "teaching", "hobbies"]
 ACTIVITY_SECTION_TITLES = {"projects": "Projects", "teaching": "Teaching", "hobbies": "Hobbies"}
@@ -113,6 +119,11 @@ def normalize_member_row(raw):
         "phdtopictitle": out.get("phdtopictitle", ""),
         "phddate": out.get("phddate", ""),
         "phdtopicdescription": out.get("phdtopicdescription", ""),
+        # Visiting PhD students only: free text, written however it
+        # should be displayed (e.g. "September 2026"). The visitor's
+        # home university goes in the existing Institution column.
+        "visitstart": out.get("visitstart", ""),
+        "visitend": out.get("visitend", ""),
     }
 
 
@@ -133,6 +144,18 @@ def normalize_activity_row(raw):
         # matching project page.
         "projectslug": out.get("projectslug", ""),
     }
+
+
+def visit_period(m):
+    """Display text for a visiting student's stay, or "" if no dates given."""
+    start, end = m["visitstart"], m["visitend"]
+    if start and end:
+        return start + " – " + end
+    if start:
+        return "From " + start
+    if end:
+        return "Until " + end
+    return ""
 
 
 def avatar_html(m, css_class):
@@ -181,12 +204,17 @@ def render_profile_block(m):
 
     research_summary = ('<p>' + esc(m["researchsummary"]) + "</p>") if m["researchsummary"] else ""
 
+    visit_text = visit_period(m) if m["rank"] == "visiting" else ""
+    visit_html = (
+        '<p class="profile-visit"><strong>Visiting period:</strong> ' + esc(visit_text) + "</p>"
+    ) if visit_text else ""
+
     phd_date_html = (
         '      <p class="timeline-meta" style="margin-bottom: 10px;">' + esc(m["phddate"]) + '</p>\n'
     ) if m["phddate"] else ""
 
     phd_section = ""
-    if m["rank"] == "phd" and (m["phdtopictitle"] or m["phdtopicdescription"]):
+    if m["rank"] in PHD_TOPIC_RANKS and (m["phdtopictitle"] or m["phdtopicdescription"]):
         phd_section = (
             '\n\n  <section class="teaser alt">\n    <div class="wrap">\n'
             '      <p class="section-tag">[phd topic]</p>\n      <h2>PhD Topic</h2>\n'
@@ -211,6 +239,7 @@ def render_profile_block(m):
         ''' + badge_html + '''
         <p class="profile-title">''' + esc(m["role"]) + '''</p>
         <p class="profile-institution">''' + esc(m["institution"]) + '''</p>
+        ''' + visit_html + '''
 
         <p>''' + esc(m["bio"]) + '''</p>
 
@@ -384,10 +413,18 @@ def render_card(m):
         kw_html = "".join('<span class="tag">' + esc(k) + "</span>" for k in kw)
         kw_block = '\n          <div class="tag-row card-keywords">' + kw_html + "</div>"
 
+    # Visiting students: show their home institution and visit dates
+    # right under the role, since that is what identifies them.
+    visit_block = ""
+    if m["rank"] == "visiting":
+        lines = [esc(x) for x in (m["institution"], visit_period(m)) if x]
+        if lines:
+            visit_block = '\n          <p class="visit-meta">' + "<br>".join(lines) + "</p>"
+
     return ('''        <article class="member-card" data-rank="''' + esc(m["rank"]) + '''">
           ''' + avatar + '''
           <h3>''' + esc(m["name"]) + '''</h3>
-          <p class="role">''' + esc(m["role"]) + '''</p>
+          <p class="role">''' + esc(m["role"]) + '''</p>''' + visit_block + '''
           <p class="bio-snippet">''' + esc(m["biosnippet"]) + '''</p>''' + kw_block + '''
           <a class="card-link" href="members/''' + esc(m["slug"]) + '''.html">View profile &rarr;</a>
         </article>''')
@@ -449,7 +486,7 @@ def render_members_html(members):
     <div class="wrap">
       <p class="section-tag">[people]</p>
       <h1>Members</h1>
-      <p class="lede">Meet the researchers, PhD candidates, and collaborators working across XAIber-Lab's projects on explainable AI and cyber risk management.</p>
+      <p class="lede">Meet the researchers, PhD candidates, visiting students, and collaborators working across XAIber-Lab's projects on explainable AI and cyber risk management.</p>
       <!-- Populated automatically by js/members-summary.js, based on
            whatever .member-card[data-rank] elements actually exist
            below — this page is itself generated from the Members
@@ -528,6 +565,7 @@ def main():
     members_feed = [{
         "name": m["name"], "slug": m["slug"], "rank": m["rank"], "role": m["role"],
         "biosnippet": m["biosnippet"], "avatarinitials": m["avatarinitials"], "photourl": m["photourl"],
+        "institution": m["institution"], "visitstart": m["visitstart"], "visitend": m["visitend"],
     } for m in ordered]
     os.makedirs(os.path.dirname(MEMBERS_JSON_PATH), exist_ok=True)
     with open(MEMBERS_JSON_PATH, "w", encoding="utf-8") as f:

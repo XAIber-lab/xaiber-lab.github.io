@@ -56,9 +56,9 @@ Add a new row at the bottom and fill in:
 |---|---|
 | Name | Your full name |
 | Slug | **Leave blank**, it fills itself in |
-| Rank | Dropdown: `director` / `professor` / `phd` / `collaborator` |
+| Rank | Dropdown: `director` / `professor` / `phd` / `visiting` / `collaborator`. Choose `visiting` if you are a visiting PhD student: you will appear in the "Visiting PhD Students" section |
 | Role | Fills itself in automatically based on the Rank you choose (e.g. `professor` → "Professor"). You can leave it as is, or customize it if you want a more specific title — e.g. "Director and Full Professor of [subject]" instead of the generic "Director" — once you edit it by hand it stays that way |
-| Institution | Institutional affiliation |
+| Institution | Institutional affiliation. Visiting PhD students: write your **home** university here, it is shown on your card and on your page |
 | Bio | Long-form text for your personal page |
 | Bio Snippet | Short version, for your card in the members list |
 | Avatar Initials | Your initials, used only if you don't upload a photo |
@@ -68,8 +68,9 @@ Add a new row at the bottom and fill in:
 | LinkedIn / Google Scholar / ResearchGate / Personal Site | Direct links to your profiles, one per column |
 | Keywords | Research keywords, comma-separated, free text |
 | Research Summary | Short paragraph about your research interests |
-| PhD Date | PhD candidates only: free text, write it however you want it to appear (e.g. "Since November 2023" or "41st Cycle") |
-| PhD Topic Title / PhD Topic Description | PhD candidates only: title and description of your PhD topic |
+| PhD Date | PhD candidates and visiting PhD students: free text, write it however you want it to appear (e.g. "Since November 2023" or "41st Cycle") |
+| PhD Topic Title / PhD Topic Description | PhD candidates and visiting PhD students: title and description of your PhD topic |
+| Visit Start / Visit End | **Visiting PhD students only**: start and end of your visit, free text, written however you want it to appear (e.g. "September 2026" and "February 2027"). They appear as "Visiting period: September 2026 – February 2027". Leave blank if you are not a visiting student |
 
 ---
 
@@ -135,7 +136,7 @@ The **publication's own keywords** (if added in the future) don't go through any
 ## Frequently asked questions
 
 **Why is Rank a mandatory dropdown, but Role can be edited freely?**
-They're two different things. Rank decides which section you appear in on the members list (Director/Professors/PhD Candidates/Collaborators) — it must be exactly one of the four proposed values, otherwise that logic breaks, which is why it's closed. Role, on the other hand, is just the text shown on your card and your page — it doesn't drive any site logic, so you can make it more specific than the generic Rank value, with no risk. You don't have to write anything if you don't want to: as soon as you pick a Rank, Role fills itself in with a sensible default (e.g. "Professor", "PhD Candidate"). If you'd rather have a more precise title — e.g. "Director and Full Professor of [subject]" instead of the plain "Director" — you can type it yourself, and from then on it stays that way, even if your Rank changes later.
+They're two different things. Rank decides which section you appear in on the members list (Director/Professors/PhD Candidates/Visiting PhD Students/Collaborators) — it must be exactly one of the five proposed values, otherwise that logic breaks, which is why it's closed. Role, on the other hand, is just the text shown on your card and your page — it doesn't drive any site logic, so you can make it more specific than the generic Rank value, with no risk. You don't have to write anything if you don't want to: as soon as you pick a Rank, Role fills itself in with a sensible default (e.g. "Professor", "PhD Candidate"). If you'd rather have a more precise title — e.g. "Director and Full Professor of [subject]" instead of the plain "Director" — you can type it yourself, and from then on it stays that way, even if your Rank changes later.
 
 **The value I need isn't in the dropdown (e.g. a new funding region)?**
 Ask Professor Angelini — he's the only one who can add it to the Hub sheet. Once added, it becomes selectable everywhere, with nothing else needed.

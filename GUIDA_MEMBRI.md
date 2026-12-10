@@ -56,9 +56,9 @@ Aggiungi una nuova riga in fondo e compila:
 |---|---|
 | Name | Nome e cognome per esteso |
 | Slug | **Lascia vuota**, si genera da sola |
-| Rank | Menu a discesa: `director` / `professor` / `phd` / `collaborator` |
+| Rank | Menu a discesa: `director` / `professor` / `phd` / `visiting` / `collaborator`. Scegli `visiting` se sei un dottorando in visita: comparirai nella sezione "Visiting PhD Students" |
 | Role | Si autocompila da sola in base al Rank scelto (es. `professor` → "Professor"). Puoi lasciarla così, oppure personalizzarla se vuoi un titolo più specifico — es. "Direttore e Professore Ordinario di [materia]" invece del generico "Director" — una volta modificata a mano resta quella |
-| Institution | Affiliazione istituzionale |
+| Institution | Affiliazione istituzionale. Dottorandi in visita: scrivi qui la tua università **di provenienza**, viene mostrata sulla tua card e sulla tua pagina |
 | Bio | Testo lungo per la tua pagina personale |
 | Bio Snippet | Versione breve, per la card nell'elenco membri |
 | Avatar Initials | Le tue iniziali, usate solo se non carichi una foto |
@@ -68,8 +68,9 @@ Aggiungi una nuova riga in fondo e compila:
 | LinkedIn / Google Scholar / ResearchGate / Personal Site | Link diretti ai tuoi profili, uno per colonna |
 | Keywords | Parole chiave di ricerca, separate da virgola, libere |
 | Research Summary | Breve paragrafo sui tuoi interessi di ricerca |
-| PhD Date | Solo per i PhD: testo libero, scrivilo come vuoi che appaia (es. "Dal Novembre 2023" o "XLI Ciclo") |
-| PhD Topic Title / PhD Topic Description | Solo per i PhD: titolo e descrizione del tuo argomento di dottorato |
+| PhD Date | Per i PhD e i dottorandi in visita: testo libero, scrivilo come vuoi che appaia (es. "Dal Novembre 2023" o "XLI Ciclo") |
+| PhD Topic Title / PhD Topic Description | Per i PhD e i dottorandi in visita: titolo e descrizione del tuo argomento di dottorato |
+| Visit Start / Visit End | **Solo per i dottorandi in visita**: inizio e fine della visita, testo libero, scritto come vuoi che appaia (es. "Settembre 2026" e "Febbraio 2027"). Compaiono come "Visiting period: Settembre 2026 – Febbraio 2027". Lascia vuote se non sei un dottorando in visita |
 
 ---
 
@@ -135,7 +136,7 @@ Le **parole chiave della pubblicazione stessa** (se un domani verranno aggiunte)
 ## Domande frequenti
 
 **Perché Rank è un menu a discesa obbligato, ma Role si può modificare liberamente?**
-Sono due cose diverse. Rank decide in quale sezione compari nell'elenco membri (Direttore/Professori/PhD/Collaboratori) — deve essere esattamente uno dei quattro valori proposti, altrimenti quella logica si rompe, per questo è chiuso. Role invece è solo il testo che si legge sulla tua card e sulla tua pagina — non guida nessuna logica del sito, quindi puoi renderlo più specifico del generico valore di Rank, senza rischi. Non devi comunque scrivere nulla se non vuoi: appena scegli il Rank, Role si autocompila da solo con un default coerente (es. "Professor", "PhD Candidate"). Se invece preferisci un titolo più preciso — es. "Direttore e Professore Ordinario di [materia]" invece del semplice "Director" — puoi scriverlo tu a mano, e da quel momento resta quello, anche se in futuro il tuo Rank dovesse cambiare.
+Sono due cose diverse. Rank decide in quale sezione compari nell'elenco membri (Direttore/Professori/PhD/Dottorandi in visita/Collaboratori) — deve essere esattamente uno dei cinque valori proposti, altrimenti quella logica si rompe, per questo è chiuso. Role invece è solo il testo che si legge sulla tua card e sulla tua pagina — non guida nessuna logica del sito, quindi puoi renderlo più specifico del generico valore di Rank, senza rischi. Non devi comunque scrivere nulla se non vuoi: appena scegli il Rank, Role si autocompila da solo con un default coerente (es. "Professor", "PhD Candidate"). Se invece preferisci un titolo più preciso — es. "Direttore e Professore Ordinario di [materia]" invece del semplice "Director" — puoi scriverlo tu a mano, e da quel momento resta quello, anche se in futuro il tuo Rank dovesse cambiare.
 
 **Il valore che mi serve non è nel menu a discesa (es. una regione di finanziamento nuova)?**
 Fai richiesta al Professor Angelini — è l'unico che può aggiungerlo nel foglio Hub. Una volta aggiunto, compare selezionabile ovunque, senza bisogno di altre modifiche.
