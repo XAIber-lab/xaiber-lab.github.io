@@ -7,7 +7,10 @@
       "role": "Director, Associate Professor",
       "biosnippet": "Lead XAIber-Lab and supervises the group's PhD and postgraduate research.",
       "avatarinitials": "MA",
-      "photourl": "https://drive.google.com/thumbnail?id=1O1k8USuxh-r-B5SKIW9Tdn1vRVVW8Qr7&sz=w1000"
+      "photourl": "https://drive.google.com/thumbnail?id=1O1k8USuxh-r-B5SKIW9Tdn1vRVVW8Qr7&sz=w1000",
+      "institution": "Università degli Studi di Roma Link",
+      "visitstart": "",
+      "visitend": ""
     },
     {
       "name": "Tiziano Sammarone",
@@ -16,7 +19,10 @@
       "role": "PhD Candidate",
       "biosnippet": "Researcher at the intersection of AI, cybersecurity, and risk management, focused on human-AI collaboration across the risk management lifecycle.",
       "avatarinitials": "TS",
-      "photourl": "https://xaiber-lab.github.io/images/tiziano-sammarone.jpg"
+      "photourl": "https://xaiber-lab.github.io/images/tiziano-sammarone.jpg",
+      "institution": "Università degli Studi Link, Human Sciences for Innovation, Inclusion & Sustainability, 41st Cycle",
+      "visitstart": "",
+      "visitend": ""
     },
     {
       "name": "Matteo Filosa",
@@ -25,7 +31,10 @@
       "role": "PhD Candidate",
       "biosnippet": "Researcher in the User-Centered Design Methodology at the intersection of three domains: Human-Computer Interaction, Data Visualization, and Artificial Intelligence.",
       "avatarinitials": "MF",
-      "photourl": "https://drive.google.com/thumbnail?id=1kdt-Ashz9hctbFY97WyDdOM7M7RaCGFU&sz=w1000"
+      "photourl": "https://drive.google.com/thumbnail?id=1kdt-Ashz9hctbFY97WyDdOM7M7RaCGFU&sz=w1000",
+      "institution": "Sapienza Università di Roma",
+      "visitstart": "",
+      "visitend": ""
     },
     {
       "name": "Davide Bazzana",
@@ -34,7 +43,10 @@
       "role": "PhD Candidate",
       "biosnippet": "Researcher in Human-AI Interaction in contextualized, collaborative, and Extended Reality applications.",
       "avatarinitials": "DB",
-      "photourl": "https://drive.google.com/thumbnail?id=1VYWpJkEmrocjo3Zs5Fm0PHZUWjfZ3M6v&sz=w1000"
+      "photourl": "https://drive.google.com/thumbnail?id=1VYWpJkEmrocjo3Zs5Fm0PHZUWjfZ3M6v&sz=w1000",
+      "institution": "Sapienza Università di Roma",
+      "visitstart": "",
+      "visitend": "https://drive.google.com/uc?export=view&id=1VYWpJkEmrocjo3Zs5Fm0PHZUWjfZ3M6v"
     },
     {
       "name": "Xiaoyi Zhao",
@@ -43,7 +55,10 @@
       "role": "PhD Candidate",
       "biosnippet": "Researcher in human-computer interaction, Artificial Intelligence, industrial design for medical and rehabilitation, and ergonomics.",
       "avatarinitials": "XZ",
-      "photourl": "https://drive.google.com/thumbnail?id=12X_ODH49IfMvCqL5mYofchnVzRQqjzhM&sz=w1000"
+      "photourl": "https://drive.google.com/thumbnail?id=12X_ODH49IfMvCqL5mYofchnVzRQqjzhM&sz=w1000",
+      "institution": "Sapienza Università di Roma",
+      "visitstart": "",
+      "visitend": "https://drive.google.com/file/d/12X_ODH49IfMvCqL5mYofchnVzRQqjzhM/view?usp=sharing"
     }
   ]
 }
