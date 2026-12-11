@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2026-12-10T21:27:47.694726+00:00",
+  "generatedAt": "2026-12-11T22:30:26.016139+00:00",
   "source": "google-sheets",
   "publications": [
+    {
+      "title": "AGORA: Human-Supervised Automated Recommendations for Cybersecurity Compliance Auditing",
+      "authors": "Jonathan Christof Orth, Alessandro Palma & Marco Angelini",
+      "date": "2026-10-13",
+      "venue": "Springer Nature Switzerland AG, Availability, Reliability and Security",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-36885-0_16",
+      "abstract": "Ensuring compliance with cybersecurity standards is essential for auditable, consistent, and legally aligned security processes. Manual checks by security experts may be prone to subjectivity, cost, and potential bias during assessments. On the contrary, full automation may lack accountability and present corner cases where a human analysis is crucial to correctly assess the situation. This paper introduces an audit support system that unifies technical and process compliance with automated recommendations. Grounded in international standards and research, the system formalizes compliance requirements and models the execution of security governance processes (specifically, Incident Management) against relevant standards. It enables automatic auditing through conformity assessment and contextualized recommendations using process trace alignment and generative AI, with human oversight. Evaluation through two case studies, expert reviews, and quantitative analysis shows the system delivers accurate, context-aware compliance insights.",
+      "type": "Conference paper",
+      "conferencename": "International Conference on Availability, Reliability and Security",
+      "conferencedate": "August 24–27, 2026",
+      "conferencelocation": "Linköping, Sweden",
+      "thumbnailurl": "https://media.springernature.com/w120/springer-static/cover/book/978-3-032-36885-0.jpg?as=webp",
+      "bibtex": "@InProceedings{10.1007/978-3-032-36885-0_16,\nauthor=\"Orth, Jonathan Christof\nand Palma, Alessandro\nand Angelini, Marco\",\neditor=\"Nadjm-Tehrani, Simin\nand Ekelhart, Andreas\nand Atli, Buse\nand Asplund, Mikael\",\ntitle=\"AGORA: Human-Supervised Automated Recommendations for Cybersecurity Compliance Auditing\",\nbooktitle=\"Availability, Reliability and Security\",\nyear=\"2027\",\npublisher=\"Springer Nature Switzerland\",\naddress=\"Cham\",\npages=\"351--373\",\nabstract=\"Ensuring compliance with cybersecurity standards is essential for auditable, consistent, and legally aligned security processes. Manual checks by security experts may be prone to subjectivity, cost, and potential bias during assessments. On the contrary, full automation may lack accountability and present corner cases where a human analysis is crucial to correctly assess the situation. This paper introduces an audit support system that unifies technical and process compliance with automated recommendations. Grounded in international standards and research, the system formalizes compliance requirements and models the execution of security governance processes (specifically, Incident Management) against relevant standards. It enables automatic auditing through conformity assessment and contextualized recommendations using process trace alignment and generative AI, with human oversight. Evaluation through two case studies, expert reviews, and quantitative analysis shows the system delivers accurate, context-aware compliance insights.\",\nisbn=\"978-3-032-36885-0\"\n}",
+      "repositoryurl": "https://github.com/XAIber-lab/AGORA",
+      "memberslugs": "jonathan-orth, marco-angelini",
+      "projectslugs": "",
+      "pdfurl": "https://doi.org/10.1007/978-3-032-36885-0_16",
+      "apacitation": "Orth, J.C., Palma, A., Angelini, M. (2027). AGORA: Human-Supervised Automated Recommendations for Cybersecurity Compliance Auditing. In: Nadjm-Tehrani, S., Ekelhart, A., Atli, B., Asplund, M. (eds) Availability, Reliability and Security. ARES 2026. Lecture Notes in Computer Science, vol 16899. Springer, Cham. https://doi.org/10.1007/978-3-032-36885-0_16"
+    },
     {
       "title": "A Human-AI Assisted Methodology for the Generation of a Cybersecurity Controls Library",
       "authors": "Sammarone, T., Angelini, M.",
