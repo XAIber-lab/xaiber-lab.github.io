@@ -46,7 +46,7 @@
       "photourl": "https://drive.google.com/thumbnail?id=1VYWpJkEmrocjo3Zs5Fm0PHZUWjfZ3M6v&sz=w1000",
       "institution": "Sapienza Università di Roma",
       "visitstart": "",
-      "visitend": "https://drive.google.com/uc?export=view&id=1VYWpJkEmrocjo3Zs5Fm0PHZUWjfZ3M6v"
+      "visitend": ""
     },
     {
       "name": "Xiaoyi Zhao",
@@ -58,7 +58,19 @@
       "photourl": "https://drive.google.com/thumbnail?id=12X_ODH49IfMvCqL5mYofchnVzRQqjzhM&sz=w1000",
       "institution": "Sapienza Università di Roma",
       "visitstart": "",
-      "visitend": "https://drive.google.com/file/d/12X_ODH49IfMvCqL5mYofchnVzRQqjzhM/view?usp=sharing"
+      "visitend": ""
+    },
+    {
+      "name": "Jonathan Orth",
+      "slug": "jonathan-orth",
+      "rank": "phd",
+      "role": "PhD Candidate",
+      "biosnippet": "Researcher in autonomous deceptive systems in the domain of cybersecurity and AI",
+      "avatarinitials": "JO",
+      "photourl": "",
+      "institution": "Sapienza Università di Roma",
+      "visitstart": "",
+      "visitend": ""
     }
   ]
 }
