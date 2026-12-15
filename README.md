@@ -84,10 +84,14 @@ then goes:
   `background-image` directly on the element, e.g.:
   ```html
   <div class="hero-carousel-slide active" data-caption="Lab workshop"
-       style="background-image:url('https://xaiber-lab.github.io/images/workshop.jpg'); background-size:cover; background-position:center;"></div>
+       style="background-image:url('https://xaiber-lab.github.io/images/workshop.jpg'); background-size:contain; background-position:center;"></div>
   ```
   Do this per slide (delete extra `<div>`s for fewer than 4 photos, or
-  copy the block for more).
+  copy the block for more). Only the first slide has `active`. The frame
+  is **16:9** and uses `contain`, so an image is never cropped: a 16:9
+  (or 2:1) image fills it, any other shape shows with a small empty band
+  at the sides or at top and bottom. Use wide images, about 16:9, around
+  1200 px wide and under ~400 KB.
 - **Logo / favicon** -- see the "fixed filenames" section in
   `images/README.md`: replace those three files directly, no HTML edit
   needed anywhere.
@@ -101,9 +105,9 @@ are no longer static placeholders — `js/homepage-feed.js` fetches
 first few real entries:
 
 - **Projects**: first 3, in the order they appear in the Projects sheet.
-- **Members**: first 4, in rank order (Director → Professors → PhD
-  Candidates → Visiting PhD Students → Collaborators), matching the
-  grouping on `members.html`.
+- **Members**: first 4, in rank order (the same order as the sections
+  on `members.html`, see Rank below). Past collaborators never appear
+  here.
 - **Publications**: the 3 most recent by date, same sort as the full
   Publications page.
 
@@ -238,10 +242,28 @@ End`.
   Publications' "Member Slugs" column matches against, and what Member
   Activities' "Member Slug" column links back to — keep all three
   consistent.
-- **Rank** must be exactly `director`, `professor`, `phd`, `visiting`,
-  or `collaborator` (lowercase) — controls grouping on `members.html`.
-  `visiting` is the *Visiting PhD Students* section, shown between PhD
-  Candidates and Collaborators.
+- **Rank** must be exactly one of these values (lowercase, copied from
+  the Hub's "Member Rank" tab) — it controls the section on
+  `members.html`, in this order. A section with no members is not shown.
+
+  | Rank value | Section on members.html | Default Role |
+  |---|---|---|
+  | `director` | Director | Director |
+  | `professor` | Professors (full professors) | Professor |
+  | `associate-professor` | Associate Professors | Associate Professor |
+  | `assistant-professor` | Assistant Professors | Assistant Professor |
+  | `postdoc` | Postdocs | Postdoctoral Researcher |
+  | `phd` | PhD Candidates | PhD Candidate |
+  | `visiting` | Visiting PhD Students | Visiting PhD Student |
+  | `master-student` | Master's Students | Master's Student |
+  | `collaborator` | Collaborators | Collaborator |
+  | `past-collaborator` | Past Collaborators | Past Collaborator |
+
+  A Rank value that is not in this list is not shown on `members.html`.
+  To add a new one, add it in four places: `RANK_ORDER` and
+  `RANK_SECTION_TITLES` in `scripts/sync_members.py`, `RANK_ORDER` and
+  `RANK_LABELS` in `js/members-summary.js`, `ROLE_DEFAULTS` in the
+  Members Apps Script, and the Hub's "Member Rank" tab.
 - **Bio** is the long version on the personal page; **Bio Snippet** is
   the short version on the members-list card.
 - **Keywords** is comma-separated; the card shows only the first three.

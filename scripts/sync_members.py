@@ -36,14 +36,29 @@ MEMBERS_DIR = os.path.join(ROOT, "members")
 MEMBERS_HTML_PATH = os.path.join(ROOT, "members.html")
 MEMBERS_JSON_PATH = os.path.join(ROOT, "data", "members.json")
 
-RANK_ORDER = ["director", "professor", "phd", "visiting", "collaborator"]
+# Order of the sections on members.html (empty sections are skipped).
+# `professor` is the full professor; the Rank values must match the
+# Hub sheet's "Member Rank" list exactly.
+RANK_ORDER = [
+    "director", "professor", "associate-professor", "assistant-professor",
+    "postdoc", "phd", "visiting", "master-student", "collaborator",
+    "past-collaborator",
+]
 RANK_SECTION_TITLES = {
     "director": "Director",
     "professor": "Professors",
+    "associate-professor": "Associate Professors",
+    "assistant-professor": "Assistant Professors",
+    "postdoc": "Postdocs",
     "phd": "PhD Candidates",
     "visiting": "Visiting PhD Students",
+    "master-student": "Master's Students",
     "collaborator": "Collaborators",
+    "past-collaborator": "Past Collaborators",
 }
+
+# Ranks left out of the homepage members teaser (data/members.json).
+HOMEPAGE_EXCLUDED_RANKS = ("past-collaborator",)
 
 # Ranks whose pages show the "PhD Topic" section (PhD Topic Title /
 # Description / Date columns). Visiting PhD students have a PhD of
@@ -566,7 +581,7 @@ def main():
         "name": m["name"], "slug": m["slug"], "rank": m["rank"], "role": m["role"],
         "biosnippet": m["biosnippet"], "avatarinitials": m["avatarinitials"], "photourl": m["photourl"],
         "institution": m["institution"], "visitstart": m["visitstart"], "visitend": m["visitend"],
-    } for m in ordered]
+    } for m in ordered if m["rank"] not in HOMEPAGE_EXCLUDED_RANKS]
     os.makedirs(os.path.dirname(MEMBERS_JSON_PATH), exist_ok=True)
     with open(MEMBERS_JSON_PATH, "w", encoding="utf-8") as f:
         json.dump({"members": members_feed}, f, ensure_ascii=False, indent=2)

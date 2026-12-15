@@ -1,0 +1,13 @@
+diff --git a/css/style.css b/css/style.css
+index ea72e4e..b05119e 100644
+--- a/css/style.css
++++ b/css/style.css
+@@ -772,7 +772,7 @@ a.member-mini:hover h3 { color: var(--teal); }
+    whole against a soft background instead of being cropped. */
+ .pub-card-thumb {
+   width: 100%;
+-  align-self: start;
++  align-self: center;
+ }
+ .pub-card-thumb img {
+   display: block;

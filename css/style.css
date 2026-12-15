@@ -225,11 +225,11 @@ img.logo-mark {
 .hero-graphic .edge-active { stroke: var(--amber); stroke-width: 1.6; }
 
 /* --- Hero image carousel (now occupies the space the graphic used to) --- */
-.hero-carousel-wrap { justify-self: end; width: 100%; max-width: 380px; }
+.hero-carousel-wrap { justify-self: end; width: 100%; max-width: 460px; }
 .hero-carousel {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   border-radius: var(--radius);
   overflow: hidden;
   border: 1px dashed var(--line);
@@ -400,7 +400,7 @@ img.logo-mark {
 @media (max-width: 880px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-graphic { justify-self: start; max-width: 220px; order: -1; }
-  .hero-carousel-wrap { justify-self: start; max-width: 260px; order: -1; }
+  .hero-carousel-wrap { justify-self: start; max-width: 420px; order: -1; }
   .card-grid { grid-template-columns: 1fr 1fr; }
   .member-grid { grid-template-columns: 1fr 1fr; }
 }

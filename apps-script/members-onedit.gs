@@ -13,9 +13,14 @@ function onEdit(e) {
   var ROLE_DEFAULTS = {
     "director": "Director",
     "professor": "Professor",
+    "associate-professor": "Associate Professor",
+    "assistant-professor": "Assistant Professor",
+    "postdoc": "Postdoctoral Researcher",
     "phd": "PhD Candidate",
     "visiting": "Visiting PhD Student",
-    "collaborator": "Collaborator"
+    "master-student": "Master's Student",
+    "collaborator": "Collaborator",
+    "past-collaborator": "Past Collaborator"
   };
 
   var range = e.range;
