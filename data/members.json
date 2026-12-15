@@ -67,10 +67,22 @@
       "role": "PhD Candidate",
       "biosnippet": "Researcher in autonomous deceptive systems in the domain of cybersecurity and AI",
       "avatarinitials": "JO",
-      "photourl": "",
+      "photourl": "https://drive.google.com/thumbnail?id=15msmtkaxGrskh-aRnFN_YBxidR5x1nfF&sz=w1000",
       "institution": "Sapienza Università di Roma",
       "visitstart": "",
       "visitend": ""
+    },
+    {
+      "name": "Yunfeng Chen",
+      "slug": "yunfeng-chen",
+      "rank": "visiting",
+      "role": "Visiting PhD Student",
+      "biosnippet": "Researcher in human–computer interaction, cognitive modeling, human reliability assessment, and human–AI collaboration in safety-critical systems.",
+      "avatarinitials": "YC",
+      "photourl": "https://drive.google.com/file/d/12yqnqRi1bFHf6D6NCVRCPLTSaOJ5H1n-/view?usp=drive_link",
+      "institution": "Beijing Jiaotong University",
+      "visitstart": "December 2026",
+      "visitend": "November 2027"
     }
   ]
 }
