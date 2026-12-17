@@ -202,7 +202,7 @@ img.logo-mark {
 }
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: 0.95fr 1.05fr;   /* text ~47% / carousel ~53% */
   gap: 48px;
   align-items: center;
 }
@@ -225,7 +225,7 @@ img.logo-mark {
 .hero-graphic .edge-active { stroke: var(--amber); stroke-width: 1.6; }
 
 /* --- Hero image carousel (now occupies the space the graphic used to) --- */
-.hero-carousel-wrap { justify-self: end; width: 100%; max-width: 460px; }
+.hero-carousel-wrap { justify-self: end; width: 100%; max-width: 620px; }
 .hero-carousel {
   position: relative;
   width: 100%;
