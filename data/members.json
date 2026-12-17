@@ -19,7 +19,7 @@
       "role": "Postdoctoral Researcher",
       "biosnippet": "",
       "avatarinitials": "AP",
-      "photourl": "https://sites.google.com/u/0/sitesv-images-rt/APXyLQdctpzE-YxXrHOC755bYPDl4X2AbomPNLXTBYPYs7qTpBevXNwACtBK4wgP1t0HEYD-ZYiq1bFh9CqjLltwhy4uE6-XxcgygowzqLMIbRo0zNwsGwPU970xrQ4kBnKOVtdC9DG1f8HF4paHJ0x-WnRaJHjRpFTucsWGVHmA24sMihGdLtTVLIaMp6y1_ms=w16383",
+      "photourl": "https://drive.google.com/thumbnail?id=1HMIRdS9neRWY7CKoMpGhvqupONyI8TGv&sz=w1000",
       "institution": "Sapienza Università di Roma",
       "visitstart": "",
       "visitend": ""
@@ -95,6 +95,18 @@
       "institution": "Beijing Jiaotong University",
       "visitstart": "December 2026",
       "visitend": "November 2027"
+    },
+    {
+      "name": "Kejia He",
+      "slug": "Kejia He",
+      "rank": "visiting",
+      "role": "Visiting PhD Student",
+      "biosnippet": "Researcher in human–AI interaction, information behavior, digital health, and AI-assisted health information seeking and decision-making.",
+      "avatarinitials": "KH",
+      "photourl": "",
+      "institution": "Nanjing University",
+      "visitstart": "September 2026",
+      "visitend": "March 2027"
     }
   ]
 }
