@@ -512,6 +512,12 @@ def render_members_html(members):
 
   <section style="padding: 56px 0;">
     <div class="wrap">
+      <!-- Team cover photo. Fixed filename: replace images/members-cover.jpg
+           (about 5:2, e.g. 1800x720) to change it, no code edit needed.
+           If the file is missing the whole block removes itself. -->
+      <figure class="members-cover">
+        <img src="images/members-cover.jpg" alt="The XAIber-Lab team" onerror="this.parentElement.remove()">
+      </figure>
 ''' + body + '''    </div>
   </section>
 

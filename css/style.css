@@ -437,6 +437,18 @@ img.logo-mark {
 .page-head .lede { color: var(--slate); max-width: 560px; margin-top: 8px; }
 
 /* --- Members list grid --- */
+/* Team cover photo at the top of members.html (images/members-cover.jpg) */
+.members-cover { margin: 0 0 48px; }
+.members-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 2;
+  object-fit: cover;
+  background: var(--paper-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
 .member-list-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

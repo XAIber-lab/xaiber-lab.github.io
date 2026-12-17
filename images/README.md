@@ -3,9 +3,9 @@
 Host member photos, project thumbnails, and other site imagery here,
 the same way `papers/` works for publication PDFs.
 
-## The site logo — fixed filenames, don't rename
+## The site logo and the team cover photo — fixed filenames, don't rename
 
-Three files are the exception to the "anything readable" rule below,
+Four files are the exception to the "anything readable" rule below,
 because their filenames are hardcoded directly in the HTML/CSS/Python
 (not typed into a Google Sheet cell), so the name must stay exact:
 
@@ -13,13 +13,16 @@ because their filenames are hardcoded directly in the HTML/CSS/Python
 images/xaiberlab-logo.png              — the small circular mark in the header, every page
 images/xaiberlab-favicon.png           — browser tab / bookmark icon
 images/xaiberlab-apple-touch-icon.png  — iOS "add to home screen" icon
+images/members-cover.jpg               — wide team photo at the top of the Members page
 ```
 
 To update the logo in the future: replace these three files with the
 new artwork, **keeping the exact same filenames**, then commit/push. No
 HTML, CSS, or script edit needed anywhere — every page picks it up
 automatically. If you ever want to size them freshly from a source
-image, keep `xaiberlab-logo.png` roughly square (it's displayed at
+image, keep `members-cover.jpg` at 5:2 (any size; 1800x720 is plenty for the
+screen, a full-resolution crop is fine too but loads slower; if the file
+is missing the photo simply does not appear), keep `xaiberlab-logo.png` roughly square (it's displayed at
 28×28 and clipped to a circle via CSS), `xaiberlab-favicon.png` at
 512×512, and `xaiberlab-apple-touch-icon.png` at 180×180.
 
